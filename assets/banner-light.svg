@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Caio Guerras">
+  <defs>
+    <linearGradient id="fundo-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="25%" stop-color="#f6f8fa"/>
+      <stop offset="70%" stop-color="#faf5ff"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <radialGradient id="brilho-light" cx="0.80" cy="0.25" r="0.75">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity=".22"/>
+      <stop offset="50%" stop-color="#e9d5ff" stop-opacity=".15"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="roxo-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9333ea"/>
+      <stop offset="35%" stop-color="#7e22ce"/>
+      <stop offset="75%" stop-color="#6b21a8"/>
+      <stop offset="100%" stop-color="#581c87"/>
+    </linearGradient>
+    <linearGradient id="icone-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7e22ce"/>
+      <stop offset="100%" stop-color="#581c87"/>
+    </linearGradient>
+    <filter id="luz-light" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6" result="b"/>
+      <feFlood flood-color="#a855f7" flood-opacity=".25"/><feComposite in2="b" operator="in" result="s"/>
+      <feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grade-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#7e22ce" stroke-opacity=".05"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="300" rx="16" fill="url(#fundo-light)" stroke="#d0d7de" stroke-width="1"/>
+  <rect width="1280" height="300" rx="16" fill="url(#grade-light)"/>
+  <rect width="1280" height="300" rx="16" fill="url(#brilho-light)"/>
+  <g transform="translate(70 50) scale(0.2)">
+   <g filter="url(#luz-light)">
+    <animate attributeName="opacity" values=".92;1;.92" dur="3.2s" repeatCount="indefinite"/>
+    <path d="M760.9 281.0A340 340 0 1 0 760.9 719.0" fill="none" stroke="url(#roxo-light)" stroke-width="128" stroke-linecap="round"/>
+    <path d="M452 368L452 632L668 500Z" fill="url(#icone-fill)" stroke="url(#icone-fill)" stroke-width="54" stroke-linejoin="round"/>
+   </g>
+  </g>
+  <text x="300" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="800" fill="#1f2328" letter-spacing="-1.5">Caio Guerras</text>
+  <text x="302" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="600" fill="#7e22ce">Self-hosting · automação · IA aplicada no dia a dia</text>
+  <text x="302" y="224" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" fill="#57606a">~/macaé $ não manjo, tô aqui de teimosia_</text>
+</svg>
