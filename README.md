@@ -7,61 +7,81 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CaioGuerras"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=21&pause=1400&color=C084FC&center=true&vCenter=true&width=720&lines=Monto+e+opero+meu+pr%C3%B3prio+servidor+de+m%C3%ADdia;Automatizo+tudo+que+d%C3%A1+(e+o+que+n%C3%A3o+d%C3%A1+tamb%C3%A9m);IA+como+copiloto%2C+teimosia+como+motor" alt="Monto e opero meu próprio servidor de mídia; automatizo tudo que dá; IA como copiloto, teimosia como motor"></a>
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/Macaé%20·%20RJ-0d1117?style=flat-square&logo=googlemaps&logoColor=c084fc" alt="Macaé, RJ">
   <img src="https://img.shields.io/badge/self--hosting-0d1117?style=flat-square&logo=linux&logoColor=c084fc" alt="self-hosting">
   <img src="https://img.shields.io/badge/open%20source-0d1117?style=flat-square&logo=github&logoColor=c084fc" alt="open source">
 </p>
 
-## 💜 Sobre mim
+### Olá 👋
 
-- Construo e cuido de um **servidor de mídia caseiro** para a família e os amigos: Jellyfin, Plex, automação de ponta a ponta e um visual que dá orgulho de abrir.
-- Gosto de transformar coisa complicada em coisa que **qualquer pessoa usa sem manual**: um convite, uma senha e pronto.
-- Trabalho em dupla com IA: eu decido, ela acelera. O que fica bom vira projeto aberto por aqui.
+Eu monto e cuido de um servidor de mídia caseiro, o **CGSERVER**, para a minha família e os meus amigos.
+Jellyfin, Plex e automação de ponta a ponta.
 
-## 🚀 Projetos
+A regra é uma só: quem assiste não precisa de manual. Recebe um convite, entra e pronto.
+O trabalho chato fica nos bastidores.
+
+Trabalho em dupla com IA. Eu decido, ela acelera, e eu confiro o que ela entrega.
+O que fica bom vira código aberto aqui. A maior parte ainda está em construção, e eu aviso quando está.
+
+---
+
+### 🧭 Comece pelo que você precisa
+
+| Você quer… | Projeto | Estado |
+|:---|:---|:---|
+| Um player para o **seu** Jellyfin ou Plex no celular | [**Heisuca**](https://github.com/CaioGuerras/heisuca) | Android em teste |
+| Deixar o Jellyfin com cara própria, sem piscar branco ao abrir | [**cgflix-jellyfin-theme**](https://github.com/CaioGuerras/cgflix-jellyfin-theme) | Em uso no meu servidor |
+| Jellyfin numa TV Samsung (Tizen) ou LG (webOS) | [**cgflix-tv**](https://github.com/CaioGuerras/cgflix-tv) | Em construção |
+| Instalar apps próprios numa TV Samsung | [**free-my-tv**](https://github.com/CaioGuerras/free-my-tv) | Build própria |
+| Um app leve para celular simples ou TV box | [**cgflix-lite**](https://github.com/CaioGuerras/cgflix-lite) | Em construção |
+
+---
+
+### 🎬 Heisuca
+
+[**heisuca**](https://github.com/CaioGuerras/heisuca) é o meu player para Jellyfin e Plex. O usuário conecta o próprio servidor,
+sem nada embutido. É uma marca própria, separada do meu servidor.
+
+- Base: fork do [Plezy](https://github.com/edde746/plezy) (Flutter, GPL-3.0), hoje independente.
+- Hoje: Android em teste. Site e TV vêm depois.
+- Substitui o antigo [cgflix-app](https://github.com/CaioGuerras/cgflix-app), que fica só como histórico.
+
+### 🧩 Os outros
+
+- [**cgflix-jellyfin-theme**](https://github.com/CaioGuerras/cgflix-jellyfin-theme): tema roxo e preto OLED sobre o ElegantFin.
+  Injeção sem piscar via nginx, calendário pt-BR do Home Screen Sections e Moonfin Web otimizado.
+- [**cgflix-tv**](https://github.com/CaioGuerras/cgflix-tv): cliente Jellyfin para Tizen e webOS. Em construção.
+- [**free-my-tv**](https://github.com/CaioGuerras/free-my-tv): build própria do Free My TV para Samsung Tizen.
+- [**cgflix-lite**](https://github.com/CaioGuerras/cgflix-lite): app leve para celular simples e TV box (Jellyfin, Kotlin).
+  Fork do Findroid, em construção.
+
+---
+
+### ⚙️ Como eu trabalho
+
+```text
+pendências → auditar → resolver → testar → lançar → anotar o que aprendi
+```
+
+Cada IA tem um papel: uma programa, outra revisa, e quem programa não valida o próprio trabalho.
+Tudo vira nota numa memória compartilhada, para a próxima sessão não começar do zero.
+
+---
+
+### 🧰 Ferramentas do dia a dia
 
 <p align="center">
-  <a href="https://github.com/CaioGuerras/cgflix-jellyfin-theme"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CaioGuerras&repo=cgflix-jellyfin-theme&bg_color=161b22&title_color=c084fc&text_color=c9d1d9&icon_color=a855f7&border_color=30363d" alt="cgflix-jellyfin-theme"></a>
-  <a href="https://github.com/CaioGuerras/traduz-legenda"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CaioGuerras&repo=traduz-legenda&bg_color=161b22&title_color=c084fc&text_color=c9d1d9&icon_color=a855f7&border_color=30363d" alt="traduz-legenda"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/CaioGuerras/cgflix-app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CaioGuerras&repo=cgflix-app&bg_color=161b22&title_color=c084fc&text_color=c9d1d9&icon_color=a855f7&border_color=30363d" alt="cgflix-app"></a>
-  <a href="https://github.com/CaioGuerras/cgflix-lite"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CaioGuerras&repo=cgflix-lite&bg_color=161b22&title_color=c084fc&text_color=c9d1d9&icon_color=a855f7&border_color=30363d" alt="cgflix-lite"></a>
-</p>
-
-| Projeto | O que é |
-|---|---|
-| [**cgflix-jellyfin-theme**](https://github.com/CaioGuerras/cgflix-jellyfin-theme) | Tema roxo e preto OLED para o Jellyfin, sem piscar na abertura, calendário em português e Moonfin mais leve |
-| [**traduz-legenda**](https://github.com/CaioGuerras/traduz-legenda) | Traduz a legenda em inglês do anime para PT-BR com IA, por menos de 1 centavo o episódio; integra com Sonarr e Jellyfin |
-| [**cgflix-app**](https://github.com/CaioGuerras/cgflix-app) | App completo de streaming (Plex + Jellyfin, Flutter), fork do Plezy |
-| [**cgflix-lite**](https://github.com/CaioGuerras/cgflix-lite) | App leve para celular simples e TV box (Jellyfin, Kotlin), fork do Findroid |
-| **CaramelaRR** | Painel no bolso para todo o servidor (PWA) |
-
-## 🧰 Ferramentas do dia a dia
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=c084fc" alt="Python">
-  <img src="https://img.shields.io/badge/Linux-161b22?style=for-the-badge&logo=linux&logoColor=c084fc" alt="Linux">
-  <img src="https://img.shields.io/badge/Bash-161b22?style=for-the-badge&logo=gnubash&logoColor=c084fc" alt="Bash">
-  <img src="https://img.shields.io/badge/nginx-161b22?style=for-the-badge&logo=nginx&logoColor=c084fc" alt="nginx">
-  <img src="https://img.shields.io/badge/Podman-161b22?style=for-the-badge&logo=podman&logoColor=c084fc" alt="Podman">
-  <img src="https://img.shields.io/badge/Jellyfin-161b22?style=for-the-badge&logo=jellyfin&logoColor=c084fc" alt="Jellyfin">
-  <img src="https://img.shields.io/badge/Plex-161b22?style=for-the-badge&logo=plex&logoColor=c084fc" alt="Plex">
-  <img src="https://img.shields.io/badge/rclone-161b22?style=for-the-badge&logo=rclone&logoColor=c084fc" alt="rclone">
-  <img src="https://img.shields.io/badge/Flutter-161b22?style=for-the-badge&logo=flutter&logoColor=c084fc" alt="Flutter">
-  <img src="https://img.shields.io/badge/Kotlin-161b22?style=for-the-badge&logo=kotlin&logoColor=c084fc" alt="Kotlin">
-  <img src="https://img.shields.io/badge/Claude-161b22?style=for-the-badge&logo=anthropic&logoColor=c084fc" alt="Claude">
-</p>
-
-## 📊 Por aqui
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=CaioGuerras&show_icons=true&rank_icon=github&bg_color=161b22&title_color=c084fc&text_color=c9d1d9&icon_color=a855f7&border_color=30363d" alt="Estatísticas do GitHub">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CaioGuerras&layout=compact&langs_count=6&bg_color=161b22&title_color=c084fc&text_color=c9d1d9&icon_color=a855f7&border_color=30363d" alt="Linguagens mais usadas">
+  <img src="https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=c084fc" alt="Linux">
+  <img src="https://img.shields.io/badge/Bash-161b22?style=flat-square&logo=gnubash&logoColor=c084fc" alt="Bash">
+  <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=c084fc" alt="Python">
+  <img src="https://img.shields.io/badge/Podman-161b22?style=flat-square&logo=podman&logoColor=c084fc" alt="Podman">
+  <img src="https://img.shields.io/badge/nginx-161b22?style=flat-square&logo=nginx&logoColor=c084fc" alt="nginx">
+  <img src="https://img.shields.io/badge/rclone-161b22?style=flat-square&logo=rclone&logoColor=c084fc" alt="rclone">
+  <img src="https://img.shields.io/badge/Jellyfin-161b22?style=flat-square&logo=jellyfin&logoColor=c084fc" alt="Jellyfin">
+  <img src="https://img.shields.io/badge/Plex-161b22?style=flat-square&logo=plex&logoColor=c084fc" alt="Plex">
+  <img src="https://img.shields.io/badge/Flutter-161b22?style=flat-square&logo=flutter&logoColor=c084fc" alt="Flutter">
+  <img src="https://img.shields.io/badge/Kotlin-161b22?style=flat-square&logo=kotlin&logoColor=c084fc" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Claude-161b22?style=flat-square&logo=anthropic&logoColor=c084fc" alt="Claude">
 </p>
 
 <p align="center"><sub>feito com 💜 e muita teimosia</sub></p>
