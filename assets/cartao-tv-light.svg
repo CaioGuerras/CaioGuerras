@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="150" viewBox="0 0 420 150" role="img" aria-label="cgflix-tv: Cliente Jellyfin para TVs Samsung (Tizen) e LG (webOS), com controle remoto.">
+  <rect x="0.5" y="0.5" width="419" height="149" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <rect x="20" y="20" width="36" height="36" rx="9" fill="#f3e8ff"/>
+  <text x="38" y="45" text-anchor="middle" font-size="18" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">📺</text>
+  <text x="68" y="36" font-size="16" font-weight="600" fill="#1f2328" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">cgflix-tv</text>
+  <text x="68" y="54" font-size="11.5" fill="#7e22ce" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">JavaScript · Enact</text>
+  <text x="20" y="82" font-size="12.5" fill="#59636e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">Cliente Jellyfin para TVs Samsung (Tizen) e LG</text>
+  <text x="20" y="99" font-size="12.5" fill="#59636e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">(webOS), com controle remoto.</text>
+  <rect x="288.2" y="20" width="111.8" height="22" rx="11" fill="#fff8c5"/>
+  <circle cx="300.2" cy="31" r="3.5" fill="#9a6700"/>
+  <text x="309.2" y="35" font-size="11" font-weight="600" fill="#9a6700" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">em construção</text>
+</svg>

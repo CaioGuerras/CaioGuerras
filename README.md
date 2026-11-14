@@ -14,56 +14,76 @@
 
 ### Olá 👋
 
-Eu monto e cuido de um servidor de mídia caseiro, o **CGSERVER**, para a minha família e os meus amigos.
-Jellyfin, Plex e automação de ponta a ponta.
-
-A regra é uma só: quem assiste não precisa de manual. Recebe um convite, entra e pronto.
-O trabalho chato fica nos bastidores.
+Eu monto e cuido de um servidor de mídia caseiro, o **CGSERVER**, para a minha família e os meus amigos:
+Jellyfin, Plex e automação de ponta a ponta. A regra é uma só: **quem assiste não precisa de manual.**
+Recebe um convite, entra e pronto; o trabalho chato fica nos bastidores.
 
 Trabalho em dupla com IA. Eu decido, ela acelera, e eu confiro o que ela entrega.
-O que fica bom vira código aberto aqui. A maior parte ainda está em construção, e eu aviso quando está.
+O que fica bom vira código aberto aqui.
 
 ---
 
-### 🧭 Comece pelo que você precisa
+### 🎬 Em destaque: Heisuca
 
-| Você quer… | Projeto | Estado |
-|:---|:---|:---|
-| Um player para o **seu** Jellyfin ou Plex no celular | [**Heisuca**](https://github.com/CaioGuerras/heisuca) | Android em teste |
-| Deixar o Jellyfin com cara própria, sem piscar branco ao abrir | [**cgflix-jellyfin-theme**](https://github.com/CaioGuerras/cgflix-jellyfin-theme) | Em uso no meu servidor |
-| Jellyfin numa TV Samsung (Tizen) ou LG (webOS) | [**cgflix-tv**](https://github.com/CaioGuerras/cgflix-tv) | Em construção |
-| Instalar apps próprios numa TV Samsung | [**free-my-tv**](https://github.com/CaioGuerras/free-my-tv) | Build própria |
-| Um app leve para celular simples ou TV box | [**cgflix-lite**](https://github.com/CaioGuerras/cgflix-lite) | Em construção |
+<table>
+<tr>
+<td width="250" align="center">
+<a href="https://github.com/CaioGuerras/heisuca"><img src="assets/heisuca-titulo.jpg" alt="Página de uma série no Heisuca: arte em tela cheia, logo do título, botão Assistir e episódios" width="220"></a>
+</td>
+<td>
+
+**Nada entre você e o filme.**
+
+O [**Heisuca**](https://github.com/CaioGuerras/heisuca) (炳素華) é o meu player para **Jellyfin e Plex**:
+celular Android, Android TV e navegador, com a mesma cara nos três. Você conecta o seu próprio servidor;
+o app não traz conteúdo, não tem telemetria e fala português.
+
+- Início em tela cheia, com o fundo na cor de cada pôster
+- Página do título inteira: temporadas, episódios, elenco
+- Toca o arquivo como ele é, com legendas ASS no estilo original
+- Atualiza por dentro, sem loja
+
+<a href="https://heisuca.docaio.com.br/pacotes/heisuca-arm64-v8a.apk"><img src="https://img.shields.io/badge/Baixar-Android-7e22ce?style=for-the-badge&logo=android&logoColor=white" alt="Baixar para Android"></a>
+<a href="https://heisuca.docaio.com.br/pacotes/heisuca-tv.apk"><img src="https://img.shields.io/badge/Baixar-Android%20TV-7e22ce?style=for-the-badge&logo=androidtv&logoColor=white" alt="Baixar para Android TV"></a>
+<a href="https://github.com/CaioGuerras/heisuca"><img src="https://img.shields.io/badge/C%C3%B3digo-GPL--3.0-161b22?style=for-the-badge&logo=github&logoColor=white" alt="Código no GitHub, licença GPL-3.0"></a>
+<a href="https://github.com/CaioGuerras/heisuca/issues/new/choose"><img src="https://img.shields.io/badge/Pedir%20ou%20relatar-161b22?style=for-the-badge&logo=githubdiscussions&logoColor=white" alt="Pedir ou relatar"></a>
+
+</td>
+</tr>
+</table>
 
 ---
 
-### 🎬 Heisuca
+### 🧩 Projetos
 
-[**heisuca**](https://github.com/CaioGuerras/heisuca) é o meu player para Jellyfin e Plex. O usuário conecta o próprio servidor,
-sem nada embutido. É uma marca própria, separada do meu servidor.
+<p align="center">
+<a href="https://github.com/CaioGuerras/heisuca"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cartao-heisuca-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cartao-heisuca-light.svg"><img src="assets/cartao-heisuca-dark.svg" alt="Heisuca: player para Jellyfin e Plex no celular, na TV e no navegador. Em uso." width="420"></picture></a>
+<a href="https://github.com/CaioGuerras/cgflix-jellyfin-theme"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cartao-tema-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cartao-tema-light.svg"><img src="assets/cartao-tema-dark.svg" alt="cgflix-jellyfin-theme: tema roxo e preto OLED para o Jellyfin. Em uso." width="420"></picture></a>
+</p>
+<p align="center">
+<a href="https://github.com/CaioGuerras/cgflix-tv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cartao-tv-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cartao-tv-light.svg"><img src="assets/cartao-tv-dark.svg" alt="cgflix-tv: cliente Jellyfin para TVs Samsung e LG. Em construção." width="420"></picture></a>
+<a href="https://github.com/CaioGuerras/cgflix-lite"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cartao-lite-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cartao-lite-light.svg"><img src="assets/cartao-lite-dark.svg" alt="cgflix-lite: app leve para celular simples e TV box. Em construção." width="420"></picture></a>
+</p>
+<p align="center">
+<a href="https://github.com/CaioGuerras/free-my-tv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cartao-freemytv-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cartao-freemytv-light.svg"><img src="assets/cartao-freemytv-dark.svg" alt="free-my-tv: build própria do Free My TV para TV Samsung." width="420"></picture></a>
+</p>
 
-- Base: fork do [Plezy](https://github.com/edde746/plezy) (Flutter, GPL-3.0), hoje independente.
-- Hoje: Android em teste. Site e TV vêm depois.
-- Substitui o antigo [cgflix-app](https://github.com/CaioGuerras/cgflix-app), que fica só como histórico.
-
-### 🧩 Os outros
-
-- [**cgflix-jellyfin-theme**](https://github.com/CaioGuerras/cgflix-jellyfin-theme): tema roxo e preto OLED sobre o ElegantFin.
-  Injeção sem piscar via nginx, calendário pt-BR do Home Screen Sections e Moonfin Web otimizado.
-- [**cgflix-tv**](https://github.com/CaioGuerras/cgflix-tv): cliente Jellyfin para Tizen e webOS. Em construção.
-- [**free-my-tv**](https://github.com/CaioGuerras/free-my-tv): build própria do Free My TV para Samsung Tizen.
-- [**cgflix-lite**](https://github.com/CaioGuerras/cgflix-lite): app leve para celular simples e TV box (Jellyfin, Kotlin).
-  Fork do Findroid, em construção.
+<sub>O antigo <a href="https://github.com/CaioGuerras/cgflix-app">cgflix-app</a> foi substituído pelo Heisuca e fica só como histórico.</sub>
 
 ---
 
 ### ⚙️ Como eu trabalho
 
-```text
-pendências → auditar → resolver → testar → lançar → anotar o que aprendi
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ciclo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/ciclo-light.svg">
+    <img src="assets/ciclo-dark.svg" alt="Ciclo de trabalho: pendências, auditar, resolver, testar, lançar, anotar o que aprendi" width="860">
+  </picture>
+</p>
 
-Cada IA tem um papel: uma programa, outra revisa, e quem programa não valida o próprio trabalho.
+Cada IA tem um papel: uma programa, outra revisa, e **quem programa não valida o próprio trabalho**.
+Nada vai para quem usa sem teste que falha no código antigo e passa no novo.
 Tudo vira nota numa memória compartilhada, para a próxima sessão não começar do zero.
 
 ---
