@@ -8,7 +8,7 @@
 
 ### Olá 👋
 
-Sou o Caio, de Macaé (RJ). Faço apps para assistir filmes e séries do jeito que eu queria que eles fossem:
+Sou o Caio. Faço apps para assistir filmes e séries do jeito que eu queria que eles fossem:
 bonitos, simples e sem nada no caminho entre a pessoa e o play.
 
 Programo em dupla com IA. Eu decido o que fazer, ela acelera, e eu confiro tudo o que ela entrega.
