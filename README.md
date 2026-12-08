@@ -22,6 +22,7 @@ site, landing page, app, bot, MVP e automação. O nosso próprio site é HTML e
 framework, e passa por uma bancada de acessibilidade e desempenho (axe e Lighthouse).
 
 <a href="https://all.dev.br"><img src="https://img.shields.io/badge/Conhecer-all.dev.br-7C3AED?style=for-the-badge" alt="Conhecer a AllDevs"></a>
+<a href="https://github.com/misterioso013/alldevs"><img src="https://img.shields.io/badge/C%C3%B3digo_do_site-GitHub-24292F?style=for-the-badge&logo=github" alt="Código do site da AllDevs no GitHub"></a>
 
 ---
 
