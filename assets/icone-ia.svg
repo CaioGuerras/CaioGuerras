@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Automação com IA">
+  <rect x="1" y="1" width="126" height="126" rx="30" fill="#0F0D13" stroke="#2A2733" stroke-width="2"/>
+  <path d="M64 36 L38 84 L90 84 Z" fill="none" stroke="#4A4458" stroke-width="3"/>
+  <circle cx="38" cy="84" r="10" fill="#B8ADDE"/><circle cx="90" cy="84" r="10" fill="#B8ADDE"/>
+  <circle cx="64" cy="36" r="11" fill="#C84127"/>
+</svg>

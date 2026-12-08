@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Sistemas para empresas">
+  <rect x="1" y="1" width="126" height="126" rx="30" fill="#0F0D13" stroke="#2A2733" stroke-width="2"/>
+  <rect x="38" y="32" width="52" height="66" rx="8" fill="none" stroke="#DCB875" stroke-width="4"/>
+  <rect x="52" y="26" width="24" height="12" rx="4" fill="#0F0D13" stroke="#DCB875" stroke-width="4"/>
+  <path d="M50 66 l9 9 l18 -20" fill="none" stroke="#DCB875" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
